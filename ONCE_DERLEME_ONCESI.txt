@@ -1,0 +1,36 @@
+═══════════════════════════════════════════════════════════════
+  DERLEMEDEN ÖNCE - TEK SEFERLİK ADIM (30 saniye sürer)
+═══════════════════════════════════════════════════════════════
+
+Bu paket, Gradle wrapper script'lerini (gradlew, gradlew.bat) ve
+ayar dosyasını (gradle-wrapper.properties) içeriyor. Ancak
+"gradle-wrapper.jar" adlı binary dosya internet erişimi olmayan
+bir ortamda oluşturulamadığı için pakette YOK.
+
+Bunu tamamlamak için PC'nde (internetli) SADECE ŞUNU yap:
+
+1) Bilgisayarına Gradle kurulu değilse:
+   https://gradle.org/install/ adresinden Gradle'ı kur
+   (Java 17 de kurulu olmalı)
+
+2) Bu proje klasöründe terminal/cmd aç ve TEK SEFERLİK şunu çalıştır:
+
+       gradle wrapper --gradle-version 7.6.4
+
+   Bu komut eksik olan gradle-wrapper.jar dosyasını otomatik indirir.
+
+3) Ondan sonra normal derlemeye geç:
+
+   Linux/Mac:   ./gradlew build
+   Windows:     gradlew.bat build
+
+4) Derleme bitince jar dosyası şurada olacak:
+   build/libs/watermod-1.0.0.jar
+
+5) Bu jar'ı PojavLauncher/Mojo Launcher'da:
+   /storage/emulated/0/games/PojavLauncher/.minecraft/mods/
+   klasörüne at, Forge 1.20.1 profiliyle başlat.
+
+NOT: Adım 2'yi bir kere yaptıktan sonra bir daha yapmana gerek yok,
+proje kalıcı olarak tamamlanmış olur.
+═══════════════════════════════════════════════════════════════
